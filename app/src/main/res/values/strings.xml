@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Lector OCR</string>
+    <string name="open_file">Abrir archivo</string>
+    <string name="tab_viewer">Visor</string>
+    <string name="tab_text">Texto</string>
+    <string name="empty_hint">Abre o comparte un archivo\n(imagen, PDF, DOCX o XLSX)</string>
+    <string name="text_hint">Aquí aparece el texto extraído. Puedes corregirlo antes de leerlo.</string>
+    <string name="speed_fmt">Velocidad: %1$.1fx</string>
+    <string name="play">▶ Leer</string>
+    <string name="resume">▶ Continuar</string>
+    <string name="pause">⏸ Pausa</string>
+    <string name="stop">⏹ Detener</string>
+    <string name="opening">Abriendo archivo…</string>
+    <string name="ocr_running">Reconociendo texto (OCR)…</string>
+    <string name="ocr_page">OCR: página %1$d de %2$d</string>
+    <string name="no_text">No hay texto para leer</string>
+    <string name="no_text_found">No se detectó texto en el archivo</string>
+    <string name="error_generic">No se pudo procesar el archivo</string>
+    <string name="err_image">No se pudo decodificar la imagen</string>
+    <string name="err_pdf">No se pudo abrir el PDF (¿protegido con contraseña o dañado?)</string>
+    <string name="err_unsupported">Formato no soportado. Usa imagen, PDF, DOCX o XLSX (los .doc y .xls antiguos no).</string>
+</resources>
